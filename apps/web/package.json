@@ -85,7 +85,7 @@
     "jsdom": "^29.1.1",
     "rimraf": "catalog:shared",
     "typescript": "catalog:shared",
-    "vite": "^8.2.4",
+    "vite": "^8.3.7",
     "vitest": "catalog:shared"
   }
 }
