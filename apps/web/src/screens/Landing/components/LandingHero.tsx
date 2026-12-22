@@ -1,5 +1,6 @@
 import { FC } from "react";
 import { alpha, Box, Typography, useTheme } from "@mui/material";
+import { IS_DEMO } from "@/config/environment";
 import { VOCAB } from "@/config/vocab";
 import { DemoEnvironmentBadge } from "./DemoEnvironmentBadge";
 import { DemoNoticeCard } from "./DemoNoticeCard";
@@ -10,9 +11,11 @@ export const LandingHero: FC = () => {
 
   return (
     <Box className="flex flex-col items-start">
-      <Box sx={{ mb: 3.25 }}>
-        <DemoEnvironmentBadge />
-      </Box>
+      {IS_DEMO && (
+        <Box sx={{ mb: 3.25 }}>
+          <DemoEnvironmentBadge />
+        </Box>
+      )}
       <Typography
         variant="h5"
         component="p"
@@ -45,9 +48,11 @@ export const LandingHero: FC = () => {
       >
         {`Mide, reporta y toma acción sobre tu huella de carbono ${VOCAB.organization.relationalAdjective}.`}
       </Typography>
-      <Box sx={{ mt: 4.75, width: "100%" }}>
-        <DemoNoticeCard />
-      </Box>
+      {IS_DEMO && (
+        <Box sx={{ mt: 4.75, width: "100%" }}>
+          <DemoNoticeCard />
+        </Box>
+      )}
     </Box>
   );
 };
