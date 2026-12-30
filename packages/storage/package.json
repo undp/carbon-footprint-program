@@ -24,10 +24,10 @@
     "clean": "rimraf dist tsconfig.build.tsbuildinfo .turbo"
   },
   "dependencies": {
-    "@aws-sdk/client-s3": "^3.1101.0",
-    "@aws-sdk/s3-request-presigner": "^3.1101.0",
+    "@aws-sdk/client-s3": "^3.1196.0",
+    "@aws-sdk/s3-request-presigner": "^3.1196.0",
     "@azure/identity": "^4.14.1",
-    "@azure/storage-blob": "^12.33.0"
+    "@azure/storage-blob": "^12.34.0"
   },
   "devDependencies": {
     "@repo/eslint-config": "workspace:*",
