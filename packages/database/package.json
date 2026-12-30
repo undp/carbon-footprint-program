@@ -39,7 +39,7 @@
     "@repo/eslint-config": "workspace:*",
     "@types/node": "catalog:shared",
     "eslint": "catalog:shared",
-    "prisma": "^7.9.1",
+    "prisma": "^8.0.1",
     "rimraf": "catalog:shared",
     "tsx": "catalog:shared",
     "typescript": "catalog:shared",
